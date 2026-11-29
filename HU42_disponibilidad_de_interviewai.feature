@@ -5,7 +5,7 @@ Feature: HU42 - Disponibilidad de InterviewAI
   Para poder prepararme en el momento que tenga libre
 
   @AT42.1 @positivo
-  Scenario Outline: Funcionalidades principales disponibles
+  Scenario: Funcionalidades principales disponibles
     Given el servicio de InterviewAI funciona con normalidad
     When el recién egresado accede a "<funcionalidad>"
     Then la funcionalidad "<funcionalidad>" se carga correctamente
