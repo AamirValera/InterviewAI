@@ -4,8 +4,6 @@ Feature: HU20 - Registro de respuestas
   Quiero que mis respuestas sean registradas durante la simulación
   Para que puedan ser analizadas posteriormente
 
-  Background:
-    Given el recién egresado se encuentra en una simulación activa de 10 preguntas
 
   @AT20.1 @positivo
   Scenario: Respuesta registrada y asociada a su pregunta
