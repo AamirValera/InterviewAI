@@ -15,7 +15,7 @@ Feature: HU41 - Protección de información del usuario
     And no muestra información de "usuariox"
 
   @AT41.2 @negativo
-  Scenario Outline: Intento de acceso sin una sesión válida
+  Scenario: Intento de acceso sin una sesión válida
     Given una persona no tiene una sesión válida para la cuenta de "aamirv"
     When intenta acceder directamente a "<recurso>"
     Then InterviewAI rechaza el acceso
