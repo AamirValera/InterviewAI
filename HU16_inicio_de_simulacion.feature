@@ -4,10 +4,6 @@ Feature: HU16 - Inicio de simulación
   Quiero iniciar una simulación de entrevista
   Para comenzar mi práctica cuando esté preparado
 
-  Background:
-    Given el recién egresado ha iniciado sesión en InterviewAI
-    And tiene registrado su perfil profesional
-    And se encuentra en la pantalla "Configura tu entrevista"
 
   @AT16.1 @positivo
   Scenario: Simulación iniciada con una configuración completa
@@ -23,7 +19,7 @@ Feature: HU16 - Inicio de simulación
     And presenta la primera pregunta correspondiente al perfil y a la configuración seleccionados
 
   @AT16.2 @negativo
-  Scenario Outline: Inicio bloqueado por configuración pendiente
+  Scenario: Inicio bloqueado por configuración pendiente
     Given el recién egresado no ha completado el campo "<campo_pendiente>"
     When selecciona la opción "Iniciar simulación"
     Then el sistema impide el inicio de la simulación
