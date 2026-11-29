@@ -19,7 +19,7 @@ Feature: HU25 - Retroalimentación general
     And muestra sus principales aspectos por mejorar
 
   @AT25.2 @negativo
-  Scenario Outline: Simulación abandonada antes de terminar
+  Scenario: Simulación abandonada antes de terminar
     Given el recién egresado respondió <respondidas> de <total> preguntas y abandonó la simulación
     When intenta visualizar la retroalimentación general
     Then el sistema informa que no existen datos suficientes para generar un análisis completo
