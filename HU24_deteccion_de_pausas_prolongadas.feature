@@ -4,8 +4,7 @@ Feature: HU24 - Detección de pausas prolongadas
   Quiero conocer las pausas prolongadas detectadas durante la entrevista
   Para mejorar mi fluidez al responder
 
-  Background:
-    Given el umbral de pausa prolongada es de 4 segundos
+ 
 
   @AT24.1 @positivo
   Scenario: Pausas prolongadas identificadas
