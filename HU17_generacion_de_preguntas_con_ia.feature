@@ -5,7 +5,7 @@ Feature: HU17 - Generación de preguntas con IA
   Para practicar diferentes situaciones de entrevista
 
   @AT17.1 @positivo
-  Scenario Outline: Preguntas generadas según el perfil y la configuración
+  Scenario: Preguntas generadas según el perfil y la configuración
     Given el recién egresado inició una simulación válida de tipo "<tipo_entrevista>"
     And eligió <cantidad> preguntas
     When el sistema procesa su perfil y su configuración
