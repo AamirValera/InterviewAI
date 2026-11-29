@@ -5,7 +5,7 @@ Feature: HU43 - Rendimiento de la plataforma
   Para realizar mis prácticas sin interrupciones ni tiempos de espera excesivos
 
   @AT43.1 @positivo
-  Scenario Outline: Funcionalidades principales responden en 3 segundos o menos
+  Scenario: Funcionalidades principales responden en 3 segundos o menos
     Given InterviewAI funciona bajo condiciones normales
     And la operación "<operacion>" no depende del procesamiento de inteligencia artificial
     When el recién egresado realiza la operación "<operacion>"
