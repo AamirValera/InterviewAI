@@ -5,7 +5,7 @@ Feature: HU18 - Preguntas adaptadas al puesto
   Para practicar contenidos relevantes para mi objetivo profesional
 
   @AT18.1 @positivo
-  Scenario Outline: Preguntas relacionadas con el puesto seleccionado
+  Scenario: Preguntas relacionadas con el puesto seleccionado
     Given el recién egresado seleccionó el puesto "<puesto>"
     When inicia la simulación
     Then el sistema muestra preguntas relacionadas con las competencias y características del puesto "<puesto>"
