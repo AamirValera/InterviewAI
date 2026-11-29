@@ -15,7 +15,7 @@ Feature: HU21 - Evaluación de claridad
       | Observación            | Expresa la idea principal de forma directa  |
 
   @AT21.2 @negativo
-  Scenario Outline: Respuesta sin contenido suficiente para evaluar
+  Scenario: Respuesta sin contenido suficiente para evaluar
     Given el recién egresado registró la respuesta "<respuesta>"
     When el sistema intenta evaluar su claridad
     Then InterviewAI informa que no existe información suficiente para realizar una evaluación adecuada
